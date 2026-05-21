@@ -1,0 +1,6 @@
+{
+  "name": "StretoCulture",
+  "description": "World-class luxury underground streetwear e-commerce brand from Myanmar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
